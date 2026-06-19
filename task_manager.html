@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="task_manager.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <main>
+        <nav>
+            <h1>Task Manager</h1>
+            <div id="mode">
+                <i class="fa-solid fa-moon" id="dark">Dark Mode</i>
+                <i class="fa-solid fa-sun" id="light"> Light Mode</i>
+            </div>
+        </nav>
+        <div class="add-task-section">
+            <div id="addtsk">
+                <i class="fa-solid fa-clipboard" id="new-task"></i>
+                <h1>Add New Task</h1>
+            </div>
+            <div class="form-div">
+                <form>
+                    <div>
+                        <h2>Task Title</h2>
+                        <input type="text" placeholder="Enter Task title" id="add-input">
+                    </div>
+                    <div>
+                        <h2>Category</h2>
+                        <select id="add-category">
+                            <option value="study">study</option>
+                            <option value="health">health</option>
+                            <option value="work">work</option>
+                            <option value="reading">reading</option>
+                            <option value="other work">other work</option>
+                        </select>
+                    </div>
+                    <div>
+                        <div>
+                            <h1></h1>
+                            <button id="add-task">
+                                <i class="fa-solid fa-plus"></i>Add Task</button>
+
+                        </div>
+
+                    </div>
+
+
+                </form>
+            </div>
+        </div>
+        <div class="functionality">
+            <div class="functionality-left">
+                <div>
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="search task...." id="search">
+                </div>
+                <div>
+                    <i class="fa-solid fa-filter"></i>
+                    <select id="functionality-category">
+
+                        <option value="all">All</option>
+                        <option value="completed">Completed</option>
+                        <option value="pending"> pending</option>
+                    </select>
+                </div>
+            </div>
+            <div class="functionality-left">
+                <button id="clear-all"><i class="fa-solid fa-trash"></i>Clear All Task</button>
+            </div>
+
+        </div>
+        <div class="counter">
+            <div class="counter-card">
+                <div>
+                    <p id="counter-i-1">
+                        <i class="fa-solid fa-hourglass-half"></i>
+                    </p>
+                </div>
+                <div>
+                    <p>Pending task</p>
+                    <h1><span id="pending-task"></span></h1>
+                </div>
+            </div>
+            <div class="counter-card">
+                <div>
+                    <p id="counter-i-2"><i class="fa-solid fa-square-check"></i> </p>
+                </div>
+                <div>
+                    <p>Completed task</p>
+                    <h1><span id="complete-task">0</span></h1>
+                </div>
+            </div>
+            <div class="counter-card">
+                <div>
+                    <p id="counter-i-3"><i class="fa-solid fa-clipboard-list"></i> </p>
+                </div>
+                <div>
+                    <p>Total task</p>
+                    <h1><span id="total-task">0</span></h1>
+                </div>
+            </div>
+        </div>
+        <div id="card-ui">
+            <!--  <div id="cards">
+                <div id="card-ui-top">
+                    <h3 ><span class="card-status">pending<span></h3>
+                    <h2>learn Dom</h2>
+                    <h4>study</h4>
+                    <h4>Date</h4>
+                </div>
+                <div id="card-ui-botton">
+                    <button id="edit">Edit</button>
+                    <button id="delete">Delete</button>
+                    <button id="complete">completed</button>
+                </div>
+            </div>-->
+
+        </div>
+
+    </main>
+    <footer>
+        <p> <i class="fa-regular fa-copyright"></i>
+            2026 Task Manager. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="task_manager.js"></script>
+</body>
+
+</html>

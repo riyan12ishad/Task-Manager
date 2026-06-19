@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+    width: 100%;
+}
+
+main {
+    width: 98%;
+    margin-left: 1%;
+    margin-bottom: 0px;
+    border: 1px solid gray;
+    min-height: 100vh;
+    background-color: whitesmoke;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color:rgba(2, 17, 49, 0.86);
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    font-size: 1.5rem;
+    color:white
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+}
+
+.add-task-section {
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    margin-left: 35px;
+    gap: 20px;
+    border: 2px solid rgba(200, 196, 196, 0.979);
+    padding: 20px 60px;
+
+}
+
+#add-input {
+    width: 480px;
+    padding: 10px;
+    font-size: 1.2rem;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 0.5px solid rgba(0, 0, 0, 0.278);
+}
+
+#add-category {
+    width: 320px;
+    padding: 10px;
+    font-size: 1.2rem;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 0.5px solid rgba(0, 0, 0, 0.278);
+
+
+}
+
+#add-task {
+    margin-top: 30px;
+    width: 340px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 0.5px solid rgba(0, 0, 0, 0.278);
+    font-size: 1.2rem;
+}
+
+.functionality {
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    margin-left: 35px;
+    margin-top: 30px;
+    border: 1px solid rgba(200, 196, 196, 0.979);
+    padding: 15px 25px;
+}
+
+#clear-all {
+    padding: 10px 40px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+#search {
+    width: 400px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+#functionality-category {
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.functionality-left {
+    display: flex;
+    gap: 40px;
+}
+.functionality i{
+    font-size: 18px;
+
+
+}
+
+.counter {
+   width: 95%;
+    margin-left: 35px;
+    margin-top: 20px;
+
+    border: 1px solid gray;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.counter-card {
+    display: flex;
+    width: 350px;
+    background-color: red;
+    border-radius: 10px;
+    gap: 60px;
+    align-items: center;
+    padding: 10px 0px;
+    padding-left: 45px;
+}
+.counter i{
+    font-size: 20px;
+}
+.counter i{
+
+      
+    padding:10px;
+    border-radius: 5px;
+}
+#counter-i-1{
+    background-color:rgb(176, 232, 176);
+    border-radius: 5px;
+    color:green
+    
+
+}
+#counter-i-2{
+    background-color:#a6beeb;
+    border-radius: 5px;
+    color:#518af5
+    
+
+}
+#counter-i-3{
+    background-color: #e4cb9a;
+    border-radius: 5px;
+    color: #da9d24;
+    
+
+}
+#new-task{
+    background-color:lightblue;
+    border-radius: 5px;
+    color: black;
+    font-size: 20px;
+    padding:10px;
+    border-radius:5px;
+
+}
+
+
+#cards {
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    width: 410px;
+    background: rgba(223, 239, 246, 0.923);
+    border:1px solid #E5E7EB;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    margin-left: 50px;
+    margin-top: 50px;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#card-ui-botton {
+    display: flex;
+    gap: 10px;
+    border-top: 1px solid black;
+    padding-top: 10px;
+
+}
+
+#card-ui-botton button {
+    padding: 5px 25px;
+    border-radius: 10px;
+}
+
+.card-status {
+    padding: 3px 7px;
+    background-color: aliceblue;
+    display: inline;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+#card-ui-top {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+#card-ui {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 20px;
+}
+
+footer {
+    width: 98%;
+    height: 10%;
+    background-color:whitesmoke ;
+    display: flex;
+    padding:10px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1%;
+    border-radius: 5px;
+}
+
+#light {
+    display: none;
+    font-size: 15px;
+}
+
+#dark {
+    font-size: 15px;
+}
+
+#mode {
+    padding: 10px;
+    letter-spacing: 3px;
+}
+#addtsk{
+    display: flex;
+    gap:10px;
+    align-items: center;
+}
+.add-task-section{
+    background-color: rgb(224, 240, 246);
+    margin-top:15px;
+    border-radius:10px;
+    border:none;
+}
+.functionality{
+    background-color: rgb(242, 214, 219);
+    /* margin-top:15px;*/
+    border-radius:10px;
+    border:none
+}
+main{
+    background-color: whitesmoke;
+    border: none;
+}
+.counter{
+    background-color:transparent;
+    border:none;
+}
+.counter-card:nth-child(1){
+    background-color: #E7F2EB;
+}
+.counter-card:nth-child(2){
+    background-color: #E9EEF7;
+}
+.counter-card:nth-child(3){
+    background-color: #F7F2E8;
+}
+
+.edit{
+    background-color:#c9def9;
+    border:1px solid #91b8eb;
+}
+
+.delete{
+    background-color:#e5c8c2;
+    border:1px solid #d99588;
+}
+
+.completeTsk{
+    background-color:#E7F2EB;
+    border:1px solid #5dca80;
+}
+
+/*dark mode*/
+body.dark-mode{
+    background-color: #0F172A;
+    color: #F8FAFC;
+}
+
+body.dark-mode main{
+    background-color: #0F172A;
+}
+
+body.dark-mode nav{
+    background-color: #020617;
+}
+
+body.dark-mode .add-task-section,
+body.dark-mode .functionality,
+body.dark-mode #cards{
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+}
+
+body.dark-mode .counter-card{
+    background-color: #334155;
+    color: #F8FAFC;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode button{
+    background-color: #334155;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+}
+
+body.dark-mode input::placeholder{
+    color: #94A3B8;
+}
+
+body.dark-mode footer{
+    background-color: #020617;
+    color: #F8FAFC;
+}
+
+body.dark-mode .edit{
+    background-color:#1E40AF;
+    border-color:#3B82F6;
+}
+
+body.dark-mode .delete{
+    background-color:#7F1D1D;
+    border-color:#EF4444;
+}
+
+body.dark-mode .completeTsk{
+    background-color:#14532D;
+    border-color:#22C55E;
+}
